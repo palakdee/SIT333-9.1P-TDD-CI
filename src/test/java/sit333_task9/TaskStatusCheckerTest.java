@@ -16,7 +16,7 @@ public class TaskStatusCheckerTest {
     public void testCompletedTaskStatus() {
         TaskStatusChecker checker = new TaskStatusChecker();
         String result = checker.checkStatus("TASK102");
-        Assert.assertEquals("Completed", result);
+        Assert.assertEquals("Completed Wrong", result);
     }
 
     @Test
